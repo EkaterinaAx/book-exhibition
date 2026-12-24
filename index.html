@@ -5,120 +5,69 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Новогодняя книжная выставка">
+  <meta name="description" content="Новогодняя книжная выставка «Под ёлкой с интересной книгой»">
   <title>Под ёлкой с интересной книгой</title>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
 <header class="hero">
   <div class="hero-inner">
     <p class="eyebrow">ВИРТУАЛЬНАЯ КНИЖНАЯ ВЫСТАВКА</p>
-
     <div class="star">✦</div>
-
-    <h1>
-      Под ёлкой<br>
-      <em>с интересной книгой</em>
-    </h1>
-
-    <p class="intro">
-      Десять книг для неспешных зимних дней,
-      уютных вечеров и маленьких литературных открытий.
-    </p>
-
-    <a class="scroll-link" href="#books">
-      Выбрать книгу ↓
-    </a>
+    <h1>Под ёлкой<br><em>с интересной книгой</em></h1>
+    <p class="intro">23 книги для неспешных зимних дней, уютных вечеров и маленьких литературных открытий.</p>
+    <a class="scroll-link" href="#books">Выбрать книгу ↓</a>
   </div>
-
-  <div class="hero-decoration">
-    ✧　✦　❄　✦　✧
-  </div>
+  <div class="hero-decoration">✧　✦　❄　✦　✧</div>
 </header>
 
 <main id="books" class="main">
-
   <div class="section-heading">
     <div>
       <p class="eyebrow dark">НАША КОЛЛЕКЦИЯ</p>
       <h2>Книжные полки</h2>
     </div>
-
-    <p class="count">
-      10 историй · зимнее настроение
-    </p>
+    <p class="count">23 книги · зимнее настроение</p>
   </div>
 
   <div class="filters">
-    <button class="filter active" data-filter="Все">
-      Все книги
-    </button>
-
-    <button class="filter" data-filter="Детектив">
-      Детективы
-    </button>
-
-    <button class="filter" data-filter="Зимняя история">
-      Зимние истории
-    </button>
-
-    <button class="filter" data-filter="Рождественская история">
-      Рождественские
-    </button>
-
-    <button class="filter" data-filter="Современная проза">
-      Проза
-    </button>
-
-    <button class="filter" data-filter="Рассказы">
-      Рассказы
-    </button>
+    <button class="filter active" data-filter="Все">Все книги</button>
+    <button class="filter" data-filter="Детектив">Детективы</button>
+    <button class="filter" data-filter="Рождественская история">Рождественские</button>
+    <button class="filter" data-filter="Зимняя история">Зимние истории</button>
+    <button class="filter" data-filter="Новогодняя история">Новогодние</button>
+    <button class="filter" data-filter="Романтическая история">Романтика</button>
+    <button class="filter" data-filter="Современная проза">Современная проза</button>
+    <button class="filter" data-filter="Рассказы">Рассказы</button>
+    <button class="filter" data-filter="Фэнтези">Фэнтези</button>
+    <button class="filter" data-filter="Молодёжная проза">Молодёжная проза</button>
+    <button class="filter" data-filter="Семейная проза">Семейная проза</button>
+    <button class="filter" data-filter="Поэзия">Поэзия</button>
   </div>
 
-  <section id="book-grid" class="book-grid"></section>
-
+  <section id="book-grid" class="book-grid" aria-label="Каталог книг"></section>
 </main>
 
 <footer>
   <div class="footer-star">✦</div>
-
-  <h2>
-    Хороших каникул<br>
-    и приятного чтения!
-  </h2>
-
-  <p>
-    Пусть под ёлкой найдётся время
-    для самой интересной истории.
-  </p>
-
-  <span class="footer-line">
-    С теплом и любовью к книгам
-  </span>
+  <h2>Хороших каникул<br>и приятного чтения!</h2>
+  <p>Пусть под ёлкой найдётся время<br>для самой интересной истории.</p>
+  <span class="footer-line">С теплом и любовью к книгам</span>
 </footer>
 
 <dialog id="book-dialog" class="book-dialog">
-
   <button class="close" aria-label="Закрыть">×</button>
-
   <img id="dialog-cover" src="" alt="Обложка книги">
-
   <div class="dialog-copy">
     <p id="dialog-genre" class="eyebrow dark"></p>
     <h2 id="dialog-title"></h2>
     <p id="dialog-author" class="dialog-author"></p>
     <p id="dialog-note"></p>
   </div>
-
 </dialog>
 
 <script src="script.js"></script>
-
 </body>
 </html>
